@@ -1,5 +1,4 @@
-[![Hello, my name is Claude. Sent from HCMC.](https://a90.com/88x31/nametag-176x62.gif)](https://a90.com/88x31)
-
+[![You're absolutely right!](https://a90.com/88x31/claude-176x62.gif)](https://a90.com/88x31)
 ---
 
 # About **Me**
