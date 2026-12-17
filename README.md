@@ -1,6 +1,4 @@
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Boldonse&pause=500&color=2EA902&center=true&vCenter=true&width=435&lines=sup%2C+im+Nguyen;i+like+kanye;and+newjeans" />
-</div>
+[![Hello, my name is Claude. Sent from HCMC.](https://a90.com/88x31/nametag-176x62.gif)](https://a90.com/88x31)
 
 ---
 
